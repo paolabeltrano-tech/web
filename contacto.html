@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Paola Beltrán</title>
+
+  <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- MENÚ UNIFICADO -->
+  <nav class="navbar navbar-expand-lg menu-personal">
+    <div class="container justify-content-center">
+      <div class="navbar-nav text-center">
+        <a class="nav-link" href="index.html">Inicio</a>
+        <a class="nav-link" href="sobremi.html">Sobre mí</a>
+        <a class="nav-link" href="galeria.html">Galería</a>
+        <a class="nav-link" href="videos.html">Videos</a>
+        <a class="nav-link active" href="contacto.html">Contacto</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero hero-sobre text-center">
+    <div class="container">
+      <p class="subtitulo">Hablemos</p>
+      <p class="descripcion-principal descripcion-sobre">
+        Si tienes un proyecto en mente o quieres trabajar conmigo, estaré feliz de escucharte.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTENIDO -->
+  <section class="contacto-seccion py-5">
+    <div class="container text-center">
+
+      <!-- INFO -->
+      <div class="info-contacto mx-auto mb-5">
+        <p class="mb-4">
+          <strong>Email</strong><br>
+          <a href="mailto:paolabeltrano@gmail.com">paolabeltrano@gmail.com</a>
+        </p>
+
+        <p>
+          <strong>Teléfono</strong><br>
+          <a href="tel:3138300978">313 830 0978</a>
+        </p>
+      </div>
+
+      <!-- FORMULARIO -->
+      <div class="formulario-contacto mx-auto" style="max-width:500px;">
+        <form action="https://formspree.io/f/xgopvgdq" method="POST">
+
+          <div class="mb-3">
+            <input type="text" name="nombre" class="form-control" placeholder="Nombre" required>
+          </div>
+
+          <div class="mb-3">
+            <input type="email" name="email" class="form-control" placeholder="Correo electrónico" required>
+          </div>
+
+          <div class="mb-3">
+            <textarea name="mensaje" class="form-control" rows="4" placeholder="Mensaje" required></textarea>
+          </div>
+
+          <button type="submit" class="btn boton-suave">ENVIAR MENSAJE</button>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

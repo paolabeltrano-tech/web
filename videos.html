@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Videos | Paola Beltrán</title>
+
+  <link href="bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <style>
+    .tarjeta-video{
+      background:rgba(255,255,255,0.02);
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:22px;
+      overflow:hidden;
+      box-shadow:0 18px 40px rgba(0,0,0,0.30);
+      transition:all 0.3s ease;
+    }
+
+    .tarjeta-video:hover{
+      transform:translateY(-4px);
+      border-color:rgba(214,167,122,0.35);
+      box-shadow:0 24px 48px rgba(0,0,0,0.40);
+    }
+
+    .tarjeta-video iframe{
+      width:100%;
+      height:320px;
+      border:none;
+      display:block;
+    }
+
+    @media (max-width:768px){
+      .tarjeta-video iframe{
+        height:220px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- MENÚ -->
+  <nav class="navbar navbar-expand-lg menu-personal">
+    <div class="container justify-content-center">
+      <div class="navbar-nav text-center">
+        <a class="nav-link" href="index.html">Inicio</a>
+        <a class="nav-link" href="sobremi.html">Sobre mí</a>
+        <a class="nav-link" href="galeria.html">Galería</a>
+        <a class="nav-link active" href="videos.html">Videos</a>
+        <a class="nav-link" href="contacto.html">Contacto</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero hero-sobre text-center">
+    <div class="container">
+      <p class="subtitulo">Audiovisual</p>
+      <p class="descripcion-principal descripcion-sobre">
+        Una selección de contenidos audiovisuales que complementan mi perfil creativo y profesional.
+      </p>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section class="videos-portafolio py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-md-6">
+          <div class="tarjeta-video">
+            <iframe src="https://www.youtube.com/embed/glR8BrMYAxw" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="tarjeta-video">
+            <iframe src="https://www.youtube.com/embed/nqmcj3GYmhk" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="tarjeta-video">
+            <iframe src="https://www.youtube.com/embed/j3gRO4t8kfc" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="tarjeta-video">
+            <iframe src="https://www.youtube.com/embed/15iavrbHROM" allowfullscreen></iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
